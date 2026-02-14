@@ -1,0 +1,151 @@
+{
+  "version": "1.1",
+  "timestamp": "2026-02-14T16:10:46.334252",
+  "count": 18,
+  "questions": [
+    {
+      "number": 1,
+      "item_type": "单选题",
+      "topic": "直线与圆的方程",
+      "score": 5.0,
+      "difficulty": "低",
+      "obj_type": "客观题"
+    },
+    {
+      "number": 2,
+      "item_type": "单选题",
+      "topic": "直线与圆的方程",
+      "score": 5.0,
+      "difficulty": "低",
+      "obj_type": "客观题"
+    },
+    {
+      "number": 3,
+      "item_type": "单选题",
+      "topic": "导数综合应用",
+      "score": 5.0,
+      "difficulty": "低",
+      "obj_type": "客观题"
+    },
+    {
+      "number": 4,
+      "item_type": "单选题",
+      "topic": "二项展开式的综合应用",
+      "score": 5.0,
+      "difficulty": "低",
+      "obj_type": "客观题"
+    },
+    {
+      "number": 5,
+      "item_type": "单选题",
+      "topic": "空间向量的基础",
+      "score": 5.0,
+      "difficulty": "低",
+      "obj_type": "客观题"
+    },
+    {
+      "number": 6,
+      "item_type": "单选题",
+      "topic": "椭圆与圆相结合的动点问题",
+      "score": 5.0,
+      "difficulty": "中",
+      "obj_type": "客观题"
+    },
+    {
+      "number": 7,
+      "item_type": "单选题",
+      "topic": "空间向量在立体几何的综合应用",
+      "score": 5.0,
+      "difficulty": "中",
+      "obj_type": "客观题"
+    },
+    {
+      "number": 8,
+      "item_type": "单选题",
+      "topic": "双曲线的渐近线问题",
+      "score": 5.0,
+      "difficulty": "中",
+      "obj_type": "客观题"
+    },
+    {
+      "number": 9,
+      "item_type": "多选题",
+      "topic": "排列数和组合数的综合应用",
+      "score": 6.0,
+      "difficulty": "中",
+      "obj_type": "客观题"
+    },
+    {
+      "number": 10,
+      "item_type": "多选题",
+      "topic": "抛物线的综合应用",
+      "score": 6.0,
+      "difficulty": "中",
+      "obj_type": "客观题"
+    },
+    {
+      "number": 11,
+      "item_type": "多选题",
+      "topic": "空间向量在立体几何的综合应用",
+      "score": 6.0,
+      "difficulty": "高",
+      "obj_type": "客观题"
+    },
+    {
+      "number": 12,
+      "item_type": "填空题",
+      "topic": "直线与圆的位置关系",
+      "score": 5.0,
+      "difficulty": "低",
+      "obj_type": "主观题"
+    },
+    {
+      "number": 13,
+      "item_type": "填空题",
+      "topic": "立体几何的异面直线的夹角计算",
+      "score": 5.0,
+      "difficulty": "中",
+      "obj_type": "主观题"
+    },
+    {
+      "number": 14,
+      "item_type": "填空题",
+      "topic": "椭圆与直线位置关系的综合应用",
+      "score": 5.0,
+      "difficulty": "中",
+      "obj_type": "主观题"
+    },
+    {
+      "number": 15,
+      "item_type": "解答题",
+      "topic": "二项展开式的综合应用",
+      "score": 13.0,
+      "difficulty": "中",
+      "obj_type": "主观题"
+    },
+    {
+      "number": 16,
+      "item_type": "解答题",
+      "topic": "空间向量在立体几何的综合应用",
+      "score": 15.0,
+      "difficulty": "中",
+      "obj_type": "主观题"
+    },
+    {
+      "number": 17,
+      "item_type": "解答题",
+      "topic": "空间向量在立体几何的综合应用",
+      "score": 17.0,
+      "difficulty": "中",
+      "obj_type": "主观题"
+    },
+    {
+      "number": 18,
+      "item_type": "解答题",
+      "topic": "双曲线与直线方程的综合应用",
+      "score": 17.0,
+      "difficulty": "高",
+      "obj_type": "主观题"
+    }
+  ]
+}
